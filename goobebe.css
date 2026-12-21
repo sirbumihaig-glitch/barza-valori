@@ -182,3 +182,26 @@ h1 em,h2 em,h3 em,h4 em,.audience-intro h2 em,.practice em,.persona-description 
 .team-ring { border-color:#c3ffff!important; }
 .team-cross,.team-caption { color:#083e63!important; }
 @media(max-width:700px) { .value-item { padding-inline:15px; }.value-panel { padding-left:0; } }
+
+/* Packaging-led identity: blue to cyan, with white space and Apple typography. */
+:root { --blue:#0079e8;--surface:#eefaff;--line:#c7e7f2; }
+h1,h2,h3,h4,h1 *,h2 *,h3 *,h4 * { font-style:normal!important; }
+.audience-intro h2 span { font-style:normal!important;font-weight:600!important;color:#b9ffff!important; }
+.hero-copy h1 em { background-image:linear-gradient(110deg,#0074e8,#008eaf 75%,#007fa5); }
+.hero-art { background:radial-gradient(ellipse at 85% 12%,#9ee8ff99,transparent 58%),linear-gradient(145deg,#007aec 0%,#00b3dc 46%,#41dbdc 100%); }
+.hero-art .art-square { background:#98e9ff; }
+.audience-intro { background:linear-gradient(120deg,#006fd4 0%,#008fb9 52%,#009ea7 100%)!important; }
+.value-item:nth-child(1) { --accent:#0068b3!important;--pale:#cfeaff!important; }
+.value-item:nth-child(2) { --accent:#006b96!important;--pale:#cceff7!important; }
+.value-item:nth-child(3) { --accent:#007d84!important;--pale:#c9f3f0!important; }
+.value-item:nth-child(4) { --accent:#126cc5!important;--pale:#d7eaff!important; }
+.value-item:nth-child(5) { --accent:#075e80!important;--pale:#d2edf4!important; }
+.persona-description { background:linear-gradient(135deg,#d0ecff,#bceeed)!important; }
+.moment-card:nth-child(3) { background:#c9e6f8!important; }
+.empathy-card:nth-child(3),.empathy-card:nth-child(6) { background:#d0edf6!important; }
+.empathy-card:nth-child(4) { background:#c9e5fc!important; }
+.rival-card:nth-child(3n+2) { background:#d4edf7!important;border-top-color:#029bc0!important; }
+.rival-card:nth-child(3n) { background:#ccefeb!important;border-top-color:#009b9b!important; }
+.comp-price { background:linear-gradient(115deg,#c7eaff,#c7f1ee)!important; }
+.team-art { background:linear-gradient(135deg,#087fe2,#05b5cf 62%,#60dbdc)!important; }
+.closing { background:radial-gradient(ellipse at 90% 25%,#00b6c366,transparent 65%),linear-gradient(115deg,#06395d,#006b96 56%,#008f9d)!important; }
