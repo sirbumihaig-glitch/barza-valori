@@ -87,3 +87,62 @@ button:focus-visible,a:focus-visible,summary:focus-visible { outline:3px solid #
  .persona-profile-grid { border-radius:22px; }
 }
 @media(prefers-reduced-motion:reduce) { .button { transition:none; }.button:hover { transform:none; } }
+
+/* GOO Bebe: luminous blue, aqua and lilac, inspired by the supplied references. */
+:root { --blue:#006be6;--surface:#f2f8fc;--line:#d5e5ee;--muted:#526879; }
+h1 em,h2 em { color:#007ba8; }
+.hero-copy h1 em { background:linear-gradient(110deg,#006be6 8%,#008ba9 62%,#7753c8);-webkit-background-clip:text;background-clip:text;color:transparent; }
+.hero-art { background:radial-gradient(ellipse at 85% 12%,#c9b8f5aa,transparent 58%),linear-gradient(145deg,#0076ec 0%,#00b3dc 46%,#54e0dc 100%);box-shadow:inset 0 0 0 1px #ffffff66,0 20px 65px #007ba815;isolation:isolate; }
+.hero-art .you { color:#fff;text-shadow:0 6px 35px #006a9d22; }
+.hero-art .asterisk { color:#e7faff; }
+.hero-art .art-label,.hero-art .art-note,.hero-art .art-bottom { color:#073c65; }
+.hero-art .orbit { border-color:#fff;opacity:.5; }
+.hero-art .art-dot { background:#e9ffff;opacity:.65; }
+.hero-art .art-square { background:#b9a2ff;opacity:.45;border-radius:12px; }
+.hero-art .art-triangle { border-bottom-color:#fff;opacity:.3; }
+.hero-art .art-arch { border-color:#fff;opacity:.45; }
+.nav-cta,.button.dark,.button.light { background:#006be6;color:#fff;box-shadow:0 7px 20px #006be619; }
+.nav-cta:hover,.button:hover { background:#005bc7; }
+.value-ribbon { background:#eaf8fc;color:#075b7b;border-color:#d6edf5; }
+.value-item { --accent:#006cad!important;--pale:#edf8fc!important; }
+.value-item:nth-child(2) { --accent:#6953b7!important;--pale:#f2eefb!important; }
+.value-item:nth-child(3) { --accent:#007e88!important;--pale:#eafaf7!important; }
+.value-item:nth-child(4) { --accent:#2468c0!important;--pale:#edf4fd!important; }
+.value-item:nth-child(5) { --accent:#405b8a!important;--pale:#eff3fa!important; }
+.value-item .decision { background:var(--pale);border-left:3px solid var(--accent); }
+.audience-intro { background:linear-gradient(115deg,#edf9ff,#f4f0ff 62%,#edfbf9); }
+.audience-data .stat-large { color:#006ba9; }
+.stat-repeat .repeat-dots { color:#008eaa; }
+.comp-price { background:linear-gradient(125deg,#eaf7ff,#f2effc 100%); }
+.price-track { background:#dce7f1; }
+.price-track i { background:#628cbd; }
+.price-row.is-barza .price-track i { background:linear-gradient(90deg,#006be6,#00acbc); }
+#persona-tabs button[aria-selected=true] { background:#006cae;border-color:#006cae;color:#fff;box-shadow:0 6px 20px #006cae20; }
+.persona-description { background:linear-gradient(145deg,#eef8ff,#effaf9 58%,#f3effc); }
+.persona-description blockquote { color:#09678a; }
+.moment-card { background:#edf7fd; }
+.moment-card:nth-child(2) { background:#eaf9f7; }
+.moment-card:nth-child(3) { background:#f2eefb; }
+.empathy-card { background:#eef7ff; }
+.empathy-card:nth-child(2),.empathy-card:nth-child(5) { background:#edf9f7; }
+.empathy-card:nth-child(3),.empathy-card:nth-child(6) { background:#f2effb; }
+.empathy-card:nth-child(4) { background:#edf5fc; }
+.response-yes { background:linear-gradient(120deg,#e5f7fb,#eaf2ff); }
+.rival-card { background:#f4f8fc;border-top:3px solid #7ab8e0; }
+.rival-card:nth-child(3n+2) { background:#f5f2fb;border-top-color:#a391d0; }
+.rival-card:nth-child(3n) { background:#eff9f7;border-top-color:#62bbb9; }
+.rival-card .rival-name { color:#155f8b; }
+.rival-edge { border-color:#0098b2; }
+.team-art { background:radial-gradient(ellipse at 85% 0%,#a5a1ef77,transparent 65%),linear-gradient(135deg,#d9f3ff,#b9eee9); }
+.team-ring { border-color:#009eb5; }
+.team-cross { color:#006ba9; }
+.team-caption { color:#145374; }
+.practice { background:#f4f9fc; }
+.closing { background:radial-gradient(ellipse at 90% 25%,#8c72dd88,transparent 65%),linear-gradient(115deg,#073960,#075e85 52%,#008697);border:0; }
+.closing h2,.closing p,.closing em { color:#fff; }
+.closing .eyebrow { color:#b9edf8; }
+.closing-symbol { color:#d5faff;opacity:.2; }
+.closing .button { background:#fff;color:#07557b;box-shadow:none; }
+.closing .button:hover { background:#e5f8ff; }
+footer { background:#f1f7fa; }
+@media(prefers-reduced-motion:no-preference) { .rival-card,.empathy-card,.moment-card { transition:box-shadow .25s; }.rival-card:hover { box-shadow:0 12px 32px #184e7710; } }
