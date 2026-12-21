@@ -223,3 +223,16 @@ h1,h2,h3,h4,h1 *,h2 *,h3 *,h4 * { font-style:normal!important; }
 .rival-detail-visible { border-top-color:#6faec366!important; }
 .rival-card .rival-edge { border-color:#008eae; }
 @media(max-width:700px) { .value-item .value-panel { margin-left:0;padding:20px; } }
+
+/* Competitor-specific palettes; shared typography and card geometry. */
+.rival-card:nth-child(1) { --rival-ink:#064b90;--rival-accent:#0079c9;background:radial-gradient(ellipse at 100% 0%,#65b9ed 0%,transparent 60%),linear-gradient(145deg,#fff 8%,#deefff 56%,#a7d4f7 100%)!important; }
+.rival-card:nth-child(2) { --rival-ink:#a40b62;--rival-accent:#d60079;background:radial-gradient(ellipse at 100% 0%,#ee7cbb 0%,transparent 60%),linear-gradient(145deg,#fff 8%,#fce4f1 56%,#f4b4d7 100%)!important; }
+.rival-card:nth-child(3) { --rival-ink:#61338f;--rival-accent:#8b4ab3;background:radial-gradient(ellipse at 100% 0%,#b58bdd 0%,transparent 60%),linear-gradient(145deg,#fff 8%,#eee5f8 56%,#d1b4e9 100%)!important; }
+.rival-card:nth-child(4) { --rival-ink:#174b88;--rival-accent:#1766af;background:radial-gradient(ellipse at 100% 0%,#80b7e9 0%,transparent 58%),radial-gradient(ellipse at 100% 100%,#ffdd8d 0%,transparent 48%),linear-gradient(145deg,#fff 8%,#e0edfa 65%,#f9edce 100%)!important; }
+.rival-card:nth-child(5) { --rival-ink:#246739;--rival-accent:#4b9c33;background:radial-gradient(ellipse at 100% 0%,#9dcf76 0%,transparent 60%),linear-gradient(145deg,#fff 8%,#e7f2df 56%,#b9dda1 100%)!important; }
+.rival-card:nth-child(6) { --rival-ink:#244f82;--rival-accent:#ef7928;background:radial-gradient(ellipse at 100% 0%,#f7b371 0%,transparent 60%),radial-gradient(ellipse at 0% 100%,#bdd9ed 0%,transparent 58%),linear-gradient(145deg,#fff 8%,#fff0df 56%,#f5d0aa 100%)!important; }
+.rival-card:nth-child(7) { --rival-ink:#246a40;--rival-accent:#ed8e29;background:radial-gradient(ellipse at 100% 0%,#f4be71 0%,transparent 57%),radial-gradient(ellipse at 0% 100%,#b2d8ab 0%,transparent 60%),linear-gradient(145deg,#fff 8%,#edf4df 56%,#d8e6bf 100%)!important; }
+.rival-card .rival-name { color:var(--rival-ink)!important; }
+.rival-card .rival-edge { border-color:var(--rival-accent)!important; }
+.rival-card .rival-links a { color:var(--rival-ink)!important; }
+.rival-card .rival-detail-visible { border-color:color-mix(in srgb,var(--rival-ink) 20%,transparent)!important; }
